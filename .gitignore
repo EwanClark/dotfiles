@@ -3,9 +3,9 @@
 
 # allow configs we want to keep using this format
 # !dir/
-!DankMaterialShell/
-!danksearch/
-!dgop/
+!dankcal/
+!dms/
+!dsearch/
 !fastfetch/
 !fish/
 !gh/
@@ -17,20 +17,25 @@
 !gtk-4.0/
 gtk-4.0/*
 !gtk-4.0/gtk.css
+!spicetify/
+spicetify/*
+!spicetify/config-xpui.ini
 !chromium-flags.conf
 !code-flags.conf
 !electron-flags.conf
 !mimeapps.list
 !starship.toml
+!user-dirs.dirs
 !.gitignore
 !README.md
-!vscode_custom.css
 
 # ignore configs with secrets and auto generated color schemes
 rclone/rclone.conf
 rclone/bisync/*
-DankMaterialShell/firefox.css
-dgop/colors.json
+dms/firefox.css
+dms/plugins/
+dms/.firstlaunch
+dms/.changelog-*
 kitty/dank-tabs.conf
 kitty/dank-theme.conf
 fish/fish_variables

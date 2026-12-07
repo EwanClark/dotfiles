@@ -735,5 +735,6 @@
   "matugenScheme": "scheme-tonal-spot",
   "matugenContrast": 0,
   "matugenSpec": "2021",
-  "audioMono": false
+  "audioMono": false,
+  "notificationShowTimeoutBar": false
 }

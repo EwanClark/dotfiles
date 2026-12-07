@@ -83,6 +83,11 @@ hl.config({
 	dwindle = {
 		preserve_split = true,
 	},
+	render = {
+		-- stop fullscreen apps from forcing a colour-mode/content-type change on DP-1 (caused modeset flicker with 10-bit)
+		cm_auto_hdr = 0,
+		send_content_type = false,
+	},
 	master = {
 		mfact = 0.5,
 	},
@@ -115,6 +120,8 @@ hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
 
 require("dms.colors")
 require("dms.outputs")
+-- 10-bit + wide gamut for DP-1 (EDID: 10 bpc, BT.2020). Kept here because DMS regenerates dms/outputs.lua.
+hl.monitor({ output = "DP-1", mode = "1920x1080@239.761", position = "1920x0", scale = 1, bitdepth = 10, cm = "wide" })
 require("dms.layout")
 require("dms.cursor")
 require("dms.input")

@@ -1,9 +1,9 @@
 [Default Applications]
-text/html=chromium.desktop
-x-scheme-handler/http=chromium.desktop
-x-scheme-handler/https=chromium.desktop
-x-scheme-handler/about=chromium.desktop
-x-scheme-handler/unknown=chromium.desktop
+text/html=brave-origin.desktop
+x-scheme-handler/http=brave-origin.desktop
+x-scheme-handler/https=brave-origin.desktop
+x-scheme-handler/about=brave-origin.desktop
+x-scheme-handler/unknown=brave-origin.desktop
 x-scheme-handler/msteams=teams.desktop
 text/markdown=com.microsoft.VSCode.desktop
 text/plain=com.microsoft.VSCode.desktop
@@ -46,7 +46,7 @@ x-scheme-handler/claude=com.anthropic.Claude.desktop
 x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/discord-671636579701358592=lunarclient.desktop
 x-scheme-handler/mailto=chromium.desktop
-x-scheme-handler/t3code=t3code-url-handler.desktop
+x-scheme-handler/t3code=com.t3tools.T3Code.desktop
 application/xhtml+xml=chromium.desktop
 inode/directory=dev.duxlabs.files.desktop
 audio/mpeg=spotify-launcher.desktop
@@ -69,7 +69,7 @@ image/webp=pix.desktop
 
 [Added Associations]
 text/markdown=cursor.desktop;dms-open.desktop;dev.duxlabs.shell.notepad.desktop;nvim.desktop;
-x-scheme-handler/t3code=t3code.desktop;
+x-scheme-handler/t3code=t3code.desktop;com.t3tools.T3Code.desktop;
 application/xhtml+xml=chromium.desktop;
 text/html=chromium.desktop;
 x-scheme-handler/http=chromium.desktop;
